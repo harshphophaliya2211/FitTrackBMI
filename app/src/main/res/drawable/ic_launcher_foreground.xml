@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Outer Scale Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,20 C33.4,20 20,33.4 20,50 C20,66.6 33.4,80 50,80 C66.6,80 80,66.6 80,50 C80,33.4 66.6,20 50,20 Z M50,75 C36.2,75 25,63.8 25,50 C25,36.2 36.2,25 50,25 C63.8,25 75,36.2 75,50 C75,63.8 63.8,75 50,75 Z" />
+    <!-- Needle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,30 L47,50 L53,50 Z" />
+    <!-- Center Circle (as path) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,46 A4,4 0 1,1 50,54 A4,4 0 1,1 50,46" />
+</vector>
